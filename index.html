@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple E-Commerce</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍 Simple E-Commerce Store</h1>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+<div class="products">
+
+    <div class="product">
+        <h3>T-Shirt</h3>
+        <p>₹500</p>
+        <button onclick="addToCart('T-Shirt', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Shoes</h3>
+        <p>₹1200</p>
+        <button onclick="addToCart('Shoes', 1200)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Watch</h3>
+        <p>₹1500</p>
+        <button onclick="addToCart('Watch', 1500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Headphones</h3>
+        <p>₹800</p>
+        <button onclick="addToCart('Headphones', 800)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <h3>Backpack</h3>
+        <p>₹900</p>
+        <button onclick="addToCart('Backpack', 900)">Add to Cart</button>
+    </div>
+
+</div>
+
+<h2>🛒 Cart</h2>
+<ul id="cart"></ul>
+
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<button class="clear" onclick="clearCart()">Clear Cart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
